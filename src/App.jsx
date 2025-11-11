@@ -19,6 +19,7 @@ function App() {
         <Route path='/'  element={<Lottery/>} />
         <Route path='/counter'  element={<Counter/>} />
         <Route path='/game'  element={<Game/>} />
+        <Route path='/todo'  element={<Todo/>} />
 
       </Routes>
 

@@ -11,6 +11,11 @@ function Navbar() {
         About
       </Link>
 
+        <Link to="/todo">
+        service
+      </Link>
+
+
       <Link to="/game">
         Contact
       </Link>
